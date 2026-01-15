@@ -1,5 +1,8 @@
-## Hi there 👋
+## Hi there! 👋
 
+I’m María de la Luz, an Industrial Engineer with a strong interest in **Data Science and analytics**. I recently completed an MSc in Knowledge, Information & Data Science at UCL, where I’ve been learning and exploring topics such as Artificial Intelligence and Machine Learning through academic projects and hands-on work.
+
+This GitHub reflects my learning journey, experiments, and growing interest in applying data science to real-world problems 🤓.
 <!--
 **mdelaluzl/mdelaluzl** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
